@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "last_update": "2026-12-03T07:33:29+00:00",
+  "last_update": "2026-12-04T07:58:48+00:00",
   "conflict_zones": [
     {
       "id": "zone-ukraine",
@@ -1311,6 +1311,30 @@
     }
   ],
   "human_rights_violations": [
+    {
+      "id": "hr-7625a4c60a",
+      "name": "Cuba: New Crackdown on Journalists",
+      "region": "Caribbean",
+      "lat": 21.5,
+      "lon": -77.8,
+      "status": "active",
+      "start_date": "2026-12-04",
+      "note": "Police vehicle stationed outside a journalist's home on November 27, 2026. © 2026 Private (Washington, DC) – Cuban authorities have intensified their crackdown on independent journalists, using arbitrary detention, threats of prosecution, and restrictions on movement to suppress",
+      "source": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2026/12/04/cuba-new-crackdown-on-journalists"
+    },
+    {
+      "id": "hr-add5fd196e",
+      "name": "A Month on, Tanzanian Opposition Activist Remains Missing",
+      "region": "Eastern Africa",
+      "lat": -0.02,
+      "lon": 37.9,
+      "status": "active",
+      "start_date": "2026-12-03",
+      "note": "Twaha Mwaipaya, a prominent Tanzanian human rights defender, democracy campaigner, youth mobilizer, and former National Secretary of CHADEMA's Youth Wing (BAVICHA). © CHADEMA A month has passed since exiled Tanzanian opposition activist Twaha Mwaipaya went missing in Kenya. Maske",
+      "source": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2026/12/03/a-month-on-tanzanian-opposition-activist-remains-missing"
+    },
     {
       "id": "hr-8b896cb0fb",
       "name": "World Court Finds Myanmar Committed Rohingya Genocide",
