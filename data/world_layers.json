@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "last_update": "2026-12-08T02:08:32+00:00",
+  "last_update": "2026-12-08T18:37:03+00:00",
   "conflict_zones": [
     {
       "id": "zone-ukraine",
@@ -1311,6 +1311,18 @@
     }
   ],
   "human_rights_violations": [
+    {
+      "id": "hr-22ebb991fa",
+      "name": "Mali: Military Killed, Mutilated Civilians on Ethnic Basis",
+      "region": "Western Africa",
+      "lat": 17.6,
+      "lon": -4.0,
+      "status": "active",
+      "start_date": "2026-12-08",
+      "note": "Malian soldiers participate in training in Koulikoro, Mali, 2017. © 2017 Alexander Koerner/Getty Images (Nairobi) – The Malian armed forces on November 5, 2026, apparently tortured and executed five ethnic Fulani civilians and mutilated their bodies in central Mali, Human Rights",
+      "source": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2026/12/08/mali-military-killed-mutilated-civilians-on-ethnic-basis"
+    },
     {
       "id": "hr-7625a4c60a",
       "name": "Cuba: New Crackdown on Journalists",
