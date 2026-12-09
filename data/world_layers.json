@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "last_update": "2026-12-08T18:37:03+00:00",
+  "last_update": "2026-12-09T11:32:29+00:00",
   "conflict_zones": [
     {
       "id": "zone-ukraine",
@@ -1311,6 +1311,18 @@
     }
   ],
   "human_rights_violations": [
+    {
+      "id": "hr-af9e8bd276",
+      "name": "Two Journalists Convicted in Rwanda",
+      "region": "Eastern Africa",
+      "lat": -1.9,
+      "lon": 29.9,
+      "status": "active",
+      "start_date": "2026-12-08",
+      "note": "Augustin Nsanzimana (left) and Emmanuel Niyonshuti. © Private Last month, a court in Rwanda’s capital Kigali convicted two journalists affiliated with the YouTube channel Imbarutso ya Demokarasi for reporting on Kwa Kabuga or the Kigali Transit Center, an unofficial detention fac",
+      "source": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2026/12/08/two-journalists-convicted-in-rwanda"
+    },
     {
       "id": "hr-22ebb991fa",
       "name": "Mali: Military Killed, Mutilated Civilians on Ethnic Basis",
