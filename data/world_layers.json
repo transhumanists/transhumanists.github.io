@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "last_update": "2026-12-09T16:04:42+00:00",
+  "last_update": "2026-12-10T03:11:17+00:00",
   "conflict_zones": [
     {
       "id": "zone-ukraine",
@@ -1312,6 +1312,18 @@
     }
   ],
   "human_rights_violations": [
+    {
+      "id": "hr-8bf44e14af",
+      "name": "India: Anti-Christian Violence on the Rise",
+      "region": "Southern Asia",
+      "lat": 20.6,
+      "lon": 79.0,
+      "status": "active",
+      "start_date": "2026-12-09",
+      "note": "Members of the Christian community take part in a prayer rally to protest the spread of hatred and persecution of religious believers in Kolkata, India, November 5, 2026. © 2026 Rupak De Chowdhuri/NurPhoto via AP Photo (Tokyo) – Hindu vigilante groups in Indian states ruled by th",
+      "source": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2026/12/09/india-anti-christian-violence-on-the-rise"
+    },
     {
       "id": "hr-af9e8bd276",
       "name": "Two Journalists Convicted in Rwanda",
