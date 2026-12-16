@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "last_update": "2026-12-16T14:01:32+00:00",
+  "last_update": "2026-12-16T21:08:14+00:00",
   "conflict_zones": [
     {
       "id": "zone-ukraine",
@@ -1312,6 +1312,18 @@
     }
   ],
   "human_rights_violations": [
+    {
+      "id": "hr-6d49c5ac0f",
+      "name": "Lebanon: Bahraini Dissident at Risk of Torture if Extradited",
+      "region": "Western Asia",
+      "lat": 33.9,
+      "lon": 35.5,
+      "status": "active",
+      "start_date": "2026-12-16",
+      "note": "Beirut, Lebanon, November 3, 2024. © 2024 Elisa Gestri/Sipa via AP Photo (Beirut) – A Bahraini dissident arrested in Lebanon on December 12, 2026, is at risk of torture and an unfair trial if extradited to Bahrain, Human Rights Watch said today. Jaafar Ahmed Abdullah Salman was a",
+      "source": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2026/12/16/lebanon-bahraini-dissident-at-risk-of-torture-if-extradited"
+    },
     {
       "id": "hr-8bf44e14af",
       "name": "India: Anti-Christian Violence on the Rise",
