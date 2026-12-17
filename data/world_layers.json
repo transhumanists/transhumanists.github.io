@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "last_update": "2026-12-17T09:23:33+00:00",
+  "last_update": "2026-12-17T13:14:40+00:00",
   "conflict_zones": [
     {
       "id": "zone-ukraine",
@@ -1312,6 +1312,18 @@
     }
   ],
   "human_rights_violations": [
+    {
+      "id": "hr-502fdf0625",
+      "name": "Tunisia: Escalated Crackdown in Media Freedom",
+      "region": "Northern Africa",
+      "lat": 33.9,
+      "lon": 9.5,
+      "status": "active",
+      "start_date": "2026-12-17",
+      "note": "Zied Dabbar, president of the National Syndicate of Tunisian Journalists (SNJT), holds his national press card while speaking during a rally organized by the SNJT in support of detained Tunisian journalists outside its headquarters in Tunis, Tunisia, September 11, 2026. © 2026 Ch",
+      "source": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2026/12/17/tunisia-escalated-crackdown-in-media-freedom"
+    },
     {
       "id": "hr-6d49c5ac0f",
       "name": "Lebanon: Bahraini Dissident at Risk of Torture if Extradited",
