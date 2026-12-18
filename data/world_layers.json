@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "last_update": "2026-12-18T05:29:34+00:00",
+  "last_update": "2026-12-18T09:15:42+00:00",
   "conflict_zones": [
     {
       "id": "zone-ukraine",
@@ -1292,7 +1292,7 @@
       "status": "active",
       "note": "Full-scale invasion, millions displaced",
       "source": "UN OCHA",
-      "url": "https://data.humdata.org/dataset/ukraine-humanitarian-needs",
+      "url": "https://www.unocha.org/news/todays-top-news-central-emergency-response-fund-disability-inclusion-sudan-yemen-ukraine",
       "start_date": "2022-01-01",
       "last_news_year": 2026
     },
