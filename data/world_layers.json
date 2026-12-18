@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "last_update": "2026-12-18T12:53:10+00:00",
+  "last_update": "2026-12-18T22:04:06+00:00",
   "conflict_zones": [
     {
       "id": "zone-ukraine",
@@ -1312,6 +1312,18 @@
     }
   ],
   "human_rights_violations": [
+    {
+      "id": "hr-046136b754",
+      "name": "Russia: Human Rights Lawyers and Activists Face Grave Charges",
+      "region": "Eastern Europe",
+      "lat": 55.8,
+      "lon": 37.6,
+      "status": "active",
+      "start_date": "2026-12-18",
+      "note": "(Berlin, December 18, 2026) – Russian authorities are increasingly bringing grave criminal charges against lawyers and human rights defenders in retaliation for their legitimate work, Human Rights Watch said today. “Russian authorities are increasingly treating the defense of hum",
+      "source": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2026/12/18/russia-human-rights-lawyers-and-activists-face-grave-charges"
+    },
     {
       "id": "hr-502fdf0625",
       "name": "Tunisia: Escalated Crackdown in Media Freedom",
