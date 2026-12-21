@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "last_update": "2026-12-20T21:39:59+00:00",
+  "last_update": "2026-12-21T05:46:45+00:00",
   "conflict_zones": [
     {
       "id": "zone-ukraine",
@@ -1312,6 +1312,18 @@
     }
   ],
   "human_rights_violations": [
+    {
+      "id": "hr-67c652dd4a",
+      "name": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains",
+      "region": "Northern Africa",
+      "lat": 12.8,
+      "lon": 30.2,
+      "status": "active",
+      "start_date": "2026-12-21",
+      "note": "Deputy leader of Sudan's Rapid Support Forces (RSF) Abdul Rahim Dagalo (right) and the leader of Sudan People's Liberation Army (SPLA-North), Abdelaziz Al-Hilu, arrive for a meeting in Nairobi, Kenya, February 18, 2025. © 2025 Monicah Mwangi/Reuters (Nairobi) – Sudan People’s Lib",
+      "source": "Human Rights Watch",
+      "url": "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains"
+    },
     {
       "id": "hr-046136b754",
       "name": "Russia: Human Rights Lawyers and Activists Face Grave Charges",
